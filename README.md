@@ -1,3 +1,10 @@
+## Fork 同步记录 · 2026-12-22
+
+- 同步前的 Fork 提交为 [`6106a2d4cc275df59abb992b8ad8ad32d45f69ad`](https://github.com/AlistGo/alist/commit/6106a2d4cc275df59abb992b8ad8ad32d45f69ad)。
+- 当前基于正式发布版 v3.70.0，对应提交为 [`719a4931ff6e271383a7d3cbf220f2001f1932dd`](https://github.com/AlistGo/alist/commit/719a4931ff6e271383a7d3cbf220f2001f1932dd)。
+
+----
+
 <div align="center">
   <a href="https://alistgo.com"><img width="100px" alt="logo" src="https://cdn.jsdelivr.net/gh/alist-org/logo@main/logo.svg"/></a>
   <p><em>🗂️A file list program that supports multiple storages, powered by Gin and Solidjs.</em></p>
