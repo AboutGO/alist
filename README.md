@@ -1,7 +1,8 @@
 ## Fork 同步记录 · 2026-12-22
 
 - 同步前的 Fork 提交为 [`6106a2d4cc275df59abb992b8ad8ad32d45f69ad`](https://github.com/AlistGo/alist/commit/6106a2d4cc275df59abb992b8ad8ad32d45f69ad)。
-- 当前基于正式发布版 v3.70.0，对应提交为 [`719a4931ff6e271383a7d3cbf220f2001f1932dd`](https://github.com/AlistGo/alist/commit/719a4931ff6e271383a7d3cbf220f2001f1932dd)。
+- 回溯版本采用正式发布版 v3.70.0，对应提交为 [`719a4931ff6e271383a7d3cbf220f2001f1932dd`](https://github.com/AlistGo/alist/commit/719a4931ff6e271383a7d3cbf220f2001f1932dd)。
+- 当前代码已同步至 AlistGo/alist 的 main 分支提交 [`719a4931ff6e271383a7d3cbf220f2001f1932dd`](https://github.com/AlistGo/alist/commit/719a4931ff6e271383a7d3cbf220f2001f1932dd)。除本段记录外，文件内容与该提交一致。
 
 ----
 
